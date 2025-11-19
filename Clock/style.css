@@ -1,0 +1,69 @@
+
+    body {
+      background-color: #f8f9fa;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      transition: background-color 0.3s ease;
+      font-family: 'Poppins', sans-serif;
+    }
+    .time-box {
+      background-color: rgb(200, 212, 200);
+      padding: 40px;
+      border-radius: 15px;
+      box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+      text-align: center;
+      transition: background-color 0.3s ease, color 0.3s ease, transform 0.3s ease;
+      animation: fadeIn 1s ease-in;
+      margin-bottom: 30px;
+    }
+    .time-box:hover {
+      transform: scale(1.02);
+    }
+    .time {
+      font-size: 3rem;
+      font-weight: 600;
+    }
+    .date {
+      font-size: 1.5rem;
+      margin-top: 10px;
+      font-weight: 400;
+    }
+    .calendar {
+      background-color: rgb(106, 127, 189);
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+      transition: background-color 0.3s ease, color 0.3s ease;
+      animation: fadeIn 1s ease-in;
+      max-width: 400px;
+      width: 100%;
+    }
+    .dark-mode {
+      background-color: #212529;
+    }
+    .dark-mode .time-box,
+    .dark-mode .calendar {
+      background-color: #343a40;
+      color: white;
+    }
+    .highlight-today {
+      border: 2px solid #0d6efd;
+    }
+    .highlight-event {
+      background-color: #d1ecf1 !important;
+      border: 2px solid #0c5460 !important;
+    }
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(-20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  
